@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia (2526 estudios abiertos de Aptología)
+# Estudios de vivienda: Colombia (2527 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-colombia-debfc/
 
@@ -13,6 +13,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Alquiler en Armenia (Colombia) vs Las Heras (Argentina): Armenia (Colombia) es 1,6 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-debfc/comparar-alquiler-armenia-co-vs-las-heras-ar.html) | <https://www.aptologia.com/estudios/comparar-alquiler-armenia-co-vs-las-heras-ar> |
 | [Alquiler en Atlantico (Colombia) vs Rouen (Francia): Rouen (Francia) es 1,2 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-debfc/comparar-alquiler-atlantico-co-vs-rouen-fr.html) | <https://www.aptologia.com/estudios/comparar-alquiler-atlantico-co-vs-rouen-fr> |
 | [Alquiler en Barbosa (Colombia) vs Coimbra (Portugal): Coimbra (Portugal) es 1,9 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-debfc/comparar-alquiler-barbosa-co-vs-coimbra-pt.html) | <https://www.aptologia.com/estudios/comparar-alquiler-barbosa-co-vs-coimbra-pt> |
+| [Alquiler en Barbosa (Colombia) vs Odivelas (Portugal): Odivelas (Portugal) es 3,3 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-debfc/comparar-alquiler-barbosa-co-vs-odivelas-pt.html) | <https://www.aptologia.com/estudios/comparar-alquiler-barbosa-co-vs-odivelas-pt> |
 | [Alquiler en Barichara (Colombia) vs Rouen (Francia): Rouen (Francia) es 1,2 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-debfc/comparar-alquiler-barichara-co-vs-rouen-fr.html) | <https://www.aptologia.com/estudios/comparar-alquiler-barichara-co-vs-rouen-fr> |
 | [Alquiler en Barichara (Colombia) vs Sintra (Portugal): Sintra (Portugal) es 2,7 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-debfc/comparar-alquiler-barichara-co-vs-sintra-pt.html) | <https://www.aptologia.com/estudios/comparar-alquiler-barichara-co-vs-sintra-pt> |
 | [Alquiler en Barranquilla (Colombia) vs Braga (Portugal): Braga (Portugal) es 1,5 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-debfc/comparar-alquiler-barranquilla-co-vs-braga-pt.html) | <https://www.aptologia.com/estudios/comparar-alquiler-barranquilla-co-vs-braga-pt> |
