@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia (2527 estudios abiertos de Aptología)
+# Estudios de vivienda: Colombia (2528 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-colombia-debfc/
 
@@ -64,6 +64,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Alquiler en Guarne (Colombia) vs Odivelas (Portugal): Odivelas (Portugal) es 2,5 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-debfc/comparar-alquiler-guarne-co-vs-odivelas-pt.html) | <https://www.aptologia.com/estudios/comparar-alquiler-guarne-co-vs-odivelas-pt> |
 | [Alquiler en Guarne (Colombia) vs Porto (Portugal): Porto (Portugal) es 2,1 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-debfc/comparar-alquiler-guarne-co-vs-porto-pt.html) | <https://www.aptologia.com/estudios/comparar-alquiler-guarne-co-vs-porto-pt> |
 | [Alquiler en Guarne (Colombia) vs Rouen (Francia): Rouen (Francia) es 1,1 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-debfc/comparar-alquiler-guarne-co-vs-rouen-fr.html) | <https://www.aptologia.com/estudios/comparar-alquiler-guarne-co-vs-rouen-fr> |
+| [Alquiler en Ibagué (Colombia) vs Vila Nova de Gaia (Portugal): Vila Nova de Gaia (Portugal) es 2,7 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-debfc/comparar-alquiler-ibague-co-vs-vila-nova-de-gaia-pt.html) | <https://www.aptologia.com/estudios/comparar-alquiler-ibague-co-vs-vila-nova-de-gaia-pt> |
 | [Alquiler en Indias (Colombia) vs Las Heras (Argentina): Indias (Colombia) es 1,4 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-debfc/comparar-alquiler-indias-co-vs-las-heras-ar.html) | <https://www.aptologia.com/estudios/comparar-alquiler-indias-co-vs-las-heras-ar> |
 | [Alquiler en Indias (Colombia) vs Malvinas Argentinas (Argentina): Indias (Colombia) es 1,5 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-debfc/comparar-alquiler-indias-co-vs-malvinas-argentinas-ar.html) | <https://www.aptologia.com/estudios/comparar-alquiler-indias-co-vs-malvinas-argentinas-ar> |
 | [Alquiler en Itagüí (Colombia) vs Rouen (Francia): Itagüí (Colombia) es 1,0 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-debfc/comparar-alquiler-itagui-co-vs-rouen-fr.html) | <https://www.aptologia.com/estudios/comparar-alquiler-itagui-co-vs-rouen-fr> |
