@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia (2730 estudios abiertos de Aptología)
+# Estudios de vivienda: Colombia (2731 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-colombia-debfc/
 
@@ -2522,6 +2522,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Chía (Colombia) vs Conselheiro Lafaiete (Brasil): Chía (Colombia) es 4,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-debfc/comparar-venta-chia-co-vs-conselheiro-lafaiete-br.html) | <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-conselheiro-lafaiete-br> |
 | [Venta en Chía (Colombia) vs Exaltación de la Cruz (Argentina): Chía (Colombia) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-debfc/comparar-venta-chia-co-vs-exaltacion-de-la-cruz-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-exaltacion-de-la-cruz-ar> |
 | [Venta en Chía (Colombia) vs General Roca (Argentina): Chía (Colombia) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-debfc/comparar-venta-chia-co-vs-general-roca-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-general-roca-ar> |
+| [Venta en Chía (Colombia) vs Iquique (Chile): Iquique (Chile) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-debfc/comparar-venta-chia-co-vs-iquique-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-iquique-cl> |
 | [Venta en Chía (Colombia) vs Itabirito (Brasil): Chía (Colombia) es 5,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-debfc/comparar-venta-chia-co-vs-itabirito-br.html) | <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-itabirito-br> |
 | [Venta en Chía (Colombia) vs Mar del Tuyú (Argentina): Chía (Colombia) es 4,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-debfc/comparar-venta-chia-co-vs-mar-del-tuyu-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-mar-del-tuyu-ar> |
 | [Venta en Chía (Colombia) vs Pinamar (Argentina): Pinamar (Argentina) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-debfc/comparar-venta-chia-co-vs-pinamar-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-pinamar-ar> |
